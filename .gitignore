@@ -1,0 +1,33 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
+
+# n8n local instance data (if running self-hosted)
+.n8n/
+n8n-data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+logs/
+
+# Execution exports that may contain real customer content
+evidence/executions/*.json
+!evidence/executions/.gitkeep
+
+# Python / Node cruft (in case of helper scripts added later)
+__pycache__/
+*.pyc
+node_modules/
